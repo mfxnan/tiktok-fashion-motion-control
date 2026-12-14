@@ -1,0 +1,31 @@
+day,week,theme,target_videos,slot_1_1130,slot_2_1630,slot_3_1930,product_focus,notes,done
+1,1,Pondasi & Format,2,Hook Harga (<100k),Hook Estetik/Spill,-,PRD001,Siapkan 5 foto model & 5 ref video,false
+2,1,Pondasi & Format,2,Hook Acara/Kondangan,Hook Harga (<100k),-,PRD002,Uji 2 jenis gerakan spin vs walk,false
+3,1,Pondasi & Format,2,Hook Estetik/Spill,Hook Problem-Solution,-,PRD003,Catat CTR keranjang kuning,false
+4,1,Pondasi & Format,2,Hook Harga (<100k),Hook Detail Kain,-,PRD001,Uji caption pendek vs storytelling,false
+5,1,Pondasi & Format,2,Hook Acara/Kondangan,Hook Estetik/Spill,-,PRD002,Balas semua komentar dalam 1 jam,false
+6,1,Pondasi & Format,2,Hook Problem-Solution,Hook Harga (<100k),-,PRD003,Review 3 video views tertinggi,false
+7,1,Evaluasi Minggu 1,2,Hook Terbaik Minggu 1,Hook Terbaik Minggu 1,-,PRD001-PRD003,Pilih 2 produk juara untuk di-scale,false
+8,2,Skalasi Hook & Audio,3,Hook Harga,Hook Estetik,Hook CTA Diskon,PRD001,Ganti sound speed-up tren baru,false
+9,2,Skalasi Hook & Audio,3,Hook Acara,Hook Detail Kain,Hook Harga,PRD002,Ganti video referensi gerakan baru,false
+10,2,Skalasi Hook & Audio,3,Hook Estetik,Hook Problem-Solution,Hook Acara,PRD003,Uji variasi teks warna kuning vs putih,false
+11,2,Skalasi Hook & Audio,3,Hook Harga,Hook Detail Kain,Hook Estetik,PRD001,Batch render FFmpeg 6 video,false
+12,2,Skalasi Hook & Audio,3,Hook Problem-Solution,Hook Acara,Hook CTA Diskon,PRD002,Cek stok produk di TikTok Shop,false
+13,2,Skalasi Hook & Audio,3,Hook Estetik,Hook Harga,Hook Detail Kain,PRD003,Optimasi hashtag spesifik niche,false
+14,2,Evaluasi Minggu 2,2,Hook Juara,Hook Juara,-,Top 2 SKU,Evaluasi konversi & komisi minggu 2,false
+15,3,Ekspansi Katalog,3,Hook Harga,Hook Estetik,Hook Acara,PRD004,Tambah 5 SKU baju baru (total 10),false
+16,3,Ekspansi Katalog,3,Hook Detail Kain,Hook Problem-Solution,Hook Harga,PRD005,Generate 5 foto model baju baru,false
+17,3,Ekspansi Katalog,3,Hook Acara,Hook Estetik,Hook CTA Diskon,PRD006,Unduh 3 video referensi pose baru,false
+18,3,Ekspansi Katalog,3,Hook Harga,Hook Detail Kain,Hook Problem-Solution,PRD007,Render batch Kling/PixVerse,false
+19,3,Ekspansi Katalog,3,Hook Estetik,Hook Acara,Hook Harga,PRD008,Final edit otomatis via FFmpeg,false
+20,3,Ekspansi Katalog,3,Hook Problem-Solution,Hook Harga,Hook Estetik,PRD004-PRD008,Cek komentar pertanyaan ukuran/bahan,false
+21,3,Evaluasi Minggu 3,3,Hook Juara,Hook Juara,Hook Juara,Top 3 SKU,Audit performa 10 SKU,false
+22,4,Optimasi Konversi,3,Hook Urgensi Promo,Hook Estetik,Hook Harga,Top SKU 1,70% slot fokus ke produk konversi tinggi,false
+23,4,Optimasi Konversi,3,Hook Detail Kain,Hook Urgensi Promo,Hook Acara,Top SKU 2,Tekankan garansi bahan adem/jatuh,false
+24,4,Optimasi Konversi,3,Hook Harga,Hook Problem-Solution,Hook Urgensi Promo,Top SKU 3,Pin komentar link & info ukuran,false
+25,4,Optimasi Konversi,3,Hook Estetik,Hook Harga,Hook Detail Kain,Top SKU 1,Uji durasi pendek 9s vs 12s,false
+26,4,Optimasi Konversi,3,Hook Acara,Hook Urgensi Promo,Hook Estetik,Top SKU 2,Tambahkan overlay badge diskon,false
+27,4,Optimasi Konversi,3,Hook Problem-Solution,Hook Harga,Hook Acara,Top SKU 3,Siapkan batch konten minggu depan,false
+28,4,Optimasi Konversi,3,Hook Urgensi Promo,Hook Detail Kain,Hook Harga,Top SKU 1,Cek video yang masuk FYP untuk di-duet/re-angle,false
+29,4,Optimasi Konversi,3,Hook Estetik,Hook Acara,Hook Urgensi Promo,Top SKU 2,Repurpose video terlaris dengan hook baru,false
+30,4,Evaluasi Bulanan,3,Hook Juara,Hook Juara,Hook Urgensi Promo,All Top SKU,Rekap GMV, komisi & rencanakan bulan ke-2,false

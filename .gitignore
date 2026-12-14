@@ -1,0 +1,14 @@
+# Media outputs (uncomment if you don't want to track large video files in Git)
+# 01_foto_model/*.png
+# 01_foto_model/*.jpg
+# 02_video_referensi/*.mp4
+# 03_ai_motion_control/*.mp4
+# 04_final_edits/*.mp4
+
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+*.log
+releases/*.apk
+

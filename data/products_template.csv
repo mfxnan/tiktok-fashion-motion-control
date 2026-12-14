@@ -1,0 +1,4 @@
+product_code,product_name,category,price_idr,bio_no,affiliate_url,model_image,ref_video,motion_video,final_video,status
+PRD001,Dress Floral Korea,Dress,85000,12,https://vt.tiktok.com/example-prd001,20261214_PRD001_DressFloralKorea_BIO12_model.png,ref_spin_pose_01.mp4,20261214_PRD001_DressFloralKorea_BIO12_motion.mp4,20261214_PRD001_DressFloralKorea_BIO12_final.mp4,planned
+PRD002,Pastel Blazer Dress,Outer & Dress,119000,13,https://vt.tiktok.com/example-prd002,20261214_PRD002_PastelBlazerDress_BIO13_model.png,ref_walk_turn_02.mp4,20261214_PRD002_PastelBlazerDress_BIO13_motion.mp4,20261214_PRD002_PastelBlazerDress_BIO13_final.mp4,planned
+PRD003,Batik Modern Lengan Lace,Kondangan,135000,14,https://vt.tiktok.com/example-prd003,20261214_PRD003_BatikModernLenganLace_BIO14_model.png,ref_spin_pose_01.mp4,20261214_PRD003_BatikModernLenganLace_BIO14_motion.mp4,20261214_PRD003_BatikModernLenganLace_BIO14_final.mp4,planned
